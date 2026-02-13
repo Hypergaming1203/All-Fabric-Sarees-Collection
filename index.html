@@ -1,0 +1,359 @@
+<!DOCTYPE html>  <html lang="en">    <head>    
+    <meta charset="UTF-8">    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <title>Banarsi Saree | Premium Handcrafted Silk Sarees</title>    
+    <style>    
+        * {    
+            margin: 0;    
+            padding: 0;    
+            box-sizing: border-box;    
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    
+        }  body {    
+        background-color: #fdf6f0;    
+        color: #333;    
+        line-height: 1.6;    
+    }    header {    
+    background: linear-gradient(135deg, #9b2c2c, #6a1a1a);    
+    color: white;    
+    text-align: center;    
+    padding: 60px 20px;    
+    position: relative;    
+    overflow: hidden;    
+}    
+
+header h1 {    
+    font-size: 3.5rem;    
+    margin-bottom: 10px;    
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);    
+}    
+
+header p {    
+    font-size: 1.2rem;    
+    max-width: 800px;    
+    margin: 0 auto;    
+    opacity: 0.9;    
+}    
+
+.wave {    
+    position: absolute;    
+    bottom: 0;    
+    left: 0;    
+    width: 100%;    
+    height: 100px;    
+    background: url("data:image/svg+xml,%3Csvg viewBox='0 0 1440 320' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23fff' fill-opacity='1' d='M0,192L48,176C96,160,192,128,288,133.3C384,139,480,181,576,186.7C672,192,768,160,864,149.3C960,139,1056,181,1152,186.7C1248,192,1344,128,1392,96L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'/%3E%3C/svg%3E") no-repeat bottom;    
+    background-size: cover;    
+}    
+
+.container {    
+    max-width: 1200px;    
+    margin: 0 auto;    
+    padding: 40px 20px;    
+}    
+
+.hero {    
+    text-align: center;    
+    margin-bottom: 50px;    
+}    
+
+.hero img {    
+    width: 100%;    
+    max-width: 800px;    
+    height: 400px;    
+    object-fit: cover;    
+    border-radius: 12px;    
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);    
+}    
+
+.section-title {    
+    text-align: center;    
+    font-size: 2.2rem;    
+    color: #9b2c2c;    
+    margin-bottom: 30px;    
+    position: relative;    
+    display: inline-block;    
+    left: 50%;    
+    transform: translateX(-50%);    
+}    
+
+.section-title::after {    
+    content: '';    
+    position: absolute;    
+    bottom: -10px;    
+    left: 0;    
+    right: 0;    
+    height: 4px;    
+    background-color: #d4a577;    
+    border-radius: 2px;    
+}    
+
+.products {    
+    display: grid;    
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));    
+    gap: 25px;    
+    margin-bottom: 50px;    
+}    
+
+.product-card {    
+    background: white;    
+    border-radius: 12px;    
+    overflow: hidden;    
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;    
+}    
+
+.product-card:hover {    
+    transform: translateY(-10px);    
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);    
+}    
+
+.product-img {    
+    width: 100%;    
+    height: 250px;    
+    object-fit: cover;    
+    display: block; /* Removes extra space below the image */    
+}    
+
+.product-info {    
+    padding: 20px;    
+    text-align: center;    
+}    
+
+.product-info h3 {    
+    font-size: 1.3rem;    
+    margin-bottom: 10px;    
+    color: #6a1a1a;    
+}    
+
+.product-info p {    
+    color: #666;    
+    font-size: 0.95rem;    
+    margin-bottom: 15px;    
+}    
+
+.features {    
+    background-color: #f5e8d7;    
+    padding: 50px 20px;    
+    border-radius: 12px;    
+    margin-bottom: 50px;    
+    text-align: center;    
+}    
+
+.feature-grid {    
+    display: grid;    
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));    
+    gap: 30px;    
+    margin-top: 30px;    
+}    
+
+.feature-item {    
+    background: white;    
+    padding: 25px;    
+    border-radius: 10px;    
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);    
+}    
+
+.feature-icon {    
+    font-size: 2.5rem;    
+    color: #9b2c2c;    
+    margin-bottom: 15px;    
+}    
+
+.feature-title {    
+    font-size: 1.2rem;    
+    font-weight: 600;    
+    color: #6a1a1a;    
+    margin-bottom: 10px;    
+}    
+
+.contact-section {    
+    background: linear-gradient(135deg, #9b2c2c, #6a1a1a);    
+    color: white;    
+    text-align: center;    
+    padding: 60px 20px;    
+    border-radius: 12px;    
+    margin-bottom: 50px;    
+}    
+
+.contact-section h2 {    
+    font-size: 2.5rem;    
+    margin-bottom: 20px;    
+}    
+
+.contact-number {    
+    font-size: 2rem;    
+    font-weight: bold;    
+    margin: 20px 0;    
+    display: block;    
+    color: #ffd700;    
+}    
+
+.contact-number a {    
+    color: #ffd700;    
+    text-decoration: none;    
+}    
+
+.contact-number a:hover {    
+    text-decoration: underline;    
+}    
+
+.cta-button {    
+    display: inline-block;    
+    background-color: #ffd700;    
+    color: #6a1a1a;    
+    padding: 15px 40px;    
+    font-size: 1.2rem;    
+    font-weight: bold;    
+    border-radius: 50px;    
+    text-decoration: none;    
+    margin-top: 20px;    
+    transition: all 0.3s ease;    
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);    
+}    
+
+.cta-button:hover {    
+    transform: scale(1.05);    
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);    
+}    
+
+footer {    
+    text-align: center;    
+    padding: 30px 20px;    
+    background-color: #333;    
+    color: #ddd;    
+    font-size: 0.9rem;    
+}    
+
+.social-links {    
+    margin-bottom: 15px;    
+}    
+
+.social-links a {    
+    color: #ddd;    
+    margin: 0 10px;    
+    font-size: 1.5rem;    
+    text-decoration: none;    
+}    
+
+.social-links a:hover {    
+    color: #ffd700;    
+}    
+
+@media (max-width: 768px) {    
+    header h1 {    
+        font-size: 2.5rem;    
+    }    
+        
+    .section-title {    
+        font-size: 1.8rem;    
+    }    
+        
+    .contact-section h2 {    
+        font-size: 2rem;    
+    }    
+        
+    .contact-number {    
+        font-size: 1.5rem;    
+    }    
+}
+
+</style>  </head>    
+<body>    
+    <header>    
+        <div class="wave"></div>    
+        <h1>🧵 All Fabric Sarees Collection</h1>    
+        <p>Handcrafted Elegance from Varanasi – Authentic Indian Silk Sarees with Intricate Zari Work</p>    
+    </header>  <div class="container">    
+    <section class="hero">    
+        <img src="saree1.jpeg">    
+    </section>    <h2 class="section-title">Our Premium Collection</h2>    
+<div class="products">    
+    <div class="product-card">    
+        <img src="saree2.jpg" alt="Pure Zari Banarasi Saree" class="product-img">    
+        <div class="product-info">    
+            <h3>Pure Zari Banarasi Saree</h3>    
+            <p>Traditional gold thread work on rich silk fabric with intricate floral motifs</p>    
+        </div>    
+    </div>    
+        
+    <div class="product-card">    
+        <img src="saree3.jpeg" alt="Brocade Banarasi Saree" class="product-img">    
+        <div class="product-info">    
+            <h3>Brocade Banarasi Saree</h3>    
+            <p>Elegant floral patterns with silver zari embroidery, perfect for weddings</p>    
+        </div>    
+    </div>    
+        
+    <div class="product-card">    
+        <img src="saree4.jpg" alt="Classic Banarasi Saree" class="product-img">    
+        <div class="product-info">    
+            <h3>Classic Banarasi Saree</h3>    
+            <p>Timeless design with intricate handwoven paisley patterns from Varanasi</p>    
+        </div>    
+    </div>    
+        
+    <div class="product-card">    
+        <img src="saree5.jpg" alt="Heavy Zari Banarasi Saree" class="product-img">    
+        <div class="product-info">    
+            <h3>Heavy Zari Banarasi Saree</h3>    
+            <p>Grand occasion saree with luxurious gold detailing and Mughal-inspired motifs</p>    
+        </div>    
+    </div>    
+        
+    <div class="product-card">    
+        <img src="saree6.png" alt="Katan Silk Banarasi Saree" class="product-img">    
+        <div class="product-info">    
+            <h3>Katan Silk Banarasi Saree</h3>    
+            <p>Premium handwoven Katan silk with opulent zari butta patterns</p>    
+        </div>    
+    </div>    
+        
+    <div class="product-card">    
+        <img src="saree7.jpg" alt="Tissue Silk Banarasi Saree" class="product-img">    
+        <div class="product-info">    
+            <h3>Tissue Silk Banarasi Saree</h3>    
+            <p>Delicate tissue silk with intricate zari work, lightweight yet luxurious</p>    
+        </div>    
+    </div>    
+</div>    
+
+<section class="features">    
+    <h2 class="section-title">Why Choose Our Banarsi Sarees?</h2>    
+    <div class="feature-grid">    
+        <div class="feature-item">    
+            <div class="feature-icon">🧵</div>    
+            <div class="feature-title">Authentic Varanasi Craft</div>    
+            <p>Handwoven by skilled artisans in Varanasi using traditional techniques passed down through generations</p>    
+        </div>    
+        <div class="feature-item">    
+            <div class="feature-icon">✨</div>    
+            <div class="feature-title">Intricate Zari Work</div>    
+            <p>Exquisite gold and silver thread embroidery with Mughal-inspired floral and paisley motifs</p>    
+        </div>    
+        <div class="feature-item">    
+            <div class="feature-icon">🌿</div>    
+            <div class="feature-title">Premium Silk Fabric</div>    
+            <p>Made from finest mulberry silk, Katan, Kora, and Tissue silk for unmatched quality</p>    
+        </div>    
+        <div class="feature-item">    
+            <div class="feature-icon">📦</div>    
+            <div class="feature-title">Pan India Delivery</div>    
+            <p>Secure packaging with delivery across India</p>    
+        </div>    
+    </div>    
+</section>    
+
+<section class="contact-section">    
+    <h2>📞 Order Your Banarasi Saree Now!</h2>    
+    <p>Experience the heritage of Varanasi in every thread</p>    
+    <a href="tel:+918005348782" class="contact-number">+91 80053 48782</a>    
+    <p><strong>Call anytime</strong> to place your order or ask about custom designs</p>    
+    <a href="tel:+918005348782" class="cta-button">Call Now to Order ➜</a>    
+</section>    
+
+<footer>    
+    <div class="social-links">    
+        <a href="#" aria-label="WhatsApp">💬</a>    
+        <a href="#" aria-label="Instagram">📱</a>    
+        <a href="#" aria-label="Facebook">📘</a>    
+    </div>    
+    <p>&copy; 2025 Banarsi Saree Collection | Hand
